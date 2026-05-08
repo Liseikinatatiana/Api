@@ -5,7 +5,7 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>org.example</groupId>
-    <artifactId>Skyrexiooo</artifactId>
+    <artifactId>Api</artifactId>
     <version>1.0-SNAPSHOT</version>
 
     <properties>
@@ -14,6 +14,8 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <testng.version>7.12.0</testng.version>
         <rest-assure.version>6.0.0</rest-assure.version>
+        <json-schema-validator.vetsion>6.0.0</json-schema-validator.vetsion>
+
 
     </properties>
 
@@ -21,8 +23,14 @@
         <!-- Source: https://mvnrepository.com/artifact/io.rest-assured/json-schema-validator -->
         <dependency>
             <groupId>io.rest-assured</groupId>
-            <artifactId>json-schema-validator</artifactId>
+            <artifactId>rest-assured</artifactId>
             <version>${rest-assure.version}</version>
+            <scope>test</scope>
+        </dependency>
+        <dependency>
+            <groupId>io.rest-assured</groupId>
+            <artifactId>json-schema-validator</artifactId>
+            <version>${json-schema-validator.vetsion}</version>
             <scope>compile</scope>
         </dependency>
         <dependency>
